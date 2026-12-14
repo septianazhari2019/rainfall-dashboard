@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rainfall Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Rainfall Dashboard</h1>
+      <p class="subtitle">Daily precipitation history for Indonesian cities</p>
+    </header>
+
+    <section class="controls">
+      <label>Location
+        <select id="location"></select>
+      </label>
+      <label>Period
+        <select id="days">
+          <option value="30">Last 30 days</option>
+          <option value="90" selected>Last 90 days</option>
+          <option value="365">Last 365 days</option>
+        </select>
+      </label>
+    </section>
+
+    <p id="status" class="status" role="status"></p>
+    <section id="cards" class="cards"></section>
+
+    <section class="chart-box">
+      <canvas id="chart"></canvas>
+    </section>
+
+    <footer>
+      Data source: <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
